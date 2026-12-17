@@ -8,7 +8,7 @@
         calc(100% - var(--side-padding) * 2)
     );
 
-    margin: 64px auto 0;
+    margin: 36px auto 0;
 }
 
 /* 個別ページ */
@@ -45,7 +45,7 @@
 @media (max-width: 640px) {
 
     .section {
-        margin-top: 48px;
+        margin-top: 32px;
     }
 
 }
