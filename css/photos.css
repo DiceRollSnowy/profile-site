@@ -4,7 +4,7 @@
 
 .photo-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 16px;
 }
 
@@ -50,11 +50,8 @@
 
 .photo-image {
     width: 100%;
-
     aspect-ratio: 3 / 4;
-
     overflow: hidden;
-
     background: var(--color-background-image);
 }
 
