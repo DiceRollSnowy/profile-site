@@ -14,7 +14,7 @@
 .navigate {
     display: grid;
     gap: 16px;
-    margin-bottom: 48px;
+    margin-bottom: 32px;
 }
 
 .navigate.nv-4 {
@@ -31,7 +31,7 @@
     display: flex;
     flex-direction: column;
 
-    padding: 16px;
+    padding: 14px;
 
     color: var(--color-text);
     text-decoration: none;
