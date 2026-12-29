@@ -5,24 +5,24 @@
 .photo-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 20px;
+    gap: 16px;
 }
 
 .photo-grid-contest {
     display: grid;
-    gap: 20px;
+    gap: 16px;
 }
 
 .photo-grid-contest-horizonal {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 20px;
+    gap: 16px;
 }
 
 .photo-grid-contest-vertical {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 20px;
+    gap: 16px;
 }
 
 .photo-card {
