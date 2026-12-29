@@ -74,7 +74,7 @@
 
 .photo-content {
     position: relative;
-    padding: 18px 20px;
+    padding: 14px;
 }
 
 .photo-content h3 {
@@ -135,6 +135,6 @@
     }
 
     .photo-content {
-        padding: 12px 14px;
+        padding: 10px;
     }
 }

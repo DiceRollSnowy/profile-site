@@ -7,7 +7,7 @@
 .bento-card {
     min-width: 0;
 
-    padding: 20px;
+    padding: 16px;
 
     border: 1px solid var(--color-border);
     border-radius: var(--radius-medium);
@@ -58,7 +58,7 @@
 @media (max-width: 480px) {
 
     .bento-card {
-        padding: 16px;
+        padding: 14px;
     }
 
     .bento-card h3 {
